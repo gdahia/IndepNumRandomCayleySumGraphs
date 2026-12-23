@@ -324,7 +324,7 @@ fidelity:
     only that property.
 
 review:
-  status: "self-assessed"
+  status: "author-verified"
   reviewers:
     - "Gabriel Dahia"
   notes: >-
